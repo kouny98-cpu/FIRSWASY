@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login - FIRSWASY</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+ background:#080e1b;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+.card{
+ width:100%;
+ max-width:390px;
+ background:#142139;
+ border:1px solid #29466e;
+ border-radius:20px;
+ padding:25px;
+}
+.logo{
+ text-align:center;
+ font-size:30px;
+ font-weight:900;
+ background:linear-gradient(90deg,#2685ff,#f04460);
+ background-clip:text;
+ -webkit-background-clip:text;
+ color:transparent;
+}
+.subtitle{
+ text-align:center;
+ color:#9caec8;
+ font-size:13px;
+ margin-bottom:30px;
+}
+h2{font-size:22px}
+label{font-size:13px;color:#cbd5e1}
+input{
+ width:100%;
+ padding:14px;
+ margin:9px 0 18px;
+ border:1px solid #344967;
+ border-radius:10px;
+ background:#0b1424;
+ color:white;
+ outline:none;
+}
+button{
+ width:100%;
+ padding:15px;
+ border:0;
+ border-radius:10px;
+ color:white;
+ font-weight:bold;
+ background:linear-gradient(100deg,#1675ed,#df2946);
+}
+.note{
+ color:#94a3b8;
+ font-size:12px;
+ text-align:center;
+ margin-top:20px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="logo">FIRSWASY</div>
+ <p class="subtitle">YOUR DIGITAL CONNECTION PLATFORM</p>
+
+ <h2>Selamat Datang!</h2>
+ <p class="subtitle" style="text-align:left">
+ Masuk ke akun FIRSWASY kamu.
+ </p>
+
+ <form id="loginForm">
+  <label>Username atau Email</label>
+  <input type="text" id="username"
+   placeholder="Masukkan username" required>
+
+  <label>Password</label>
+  <input type="password" id="password"
+   placeholder="Masukkan password" required>
+
+  <button type="submit">MASUK</button>
+ </form>
+
+ <p class="note">
+ Belum punya akun? Registrasi akan kita tambahkan.
+ </p>
+</div>
+
+<script>
+document.getElementById("loginForm")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("Login API belum diaktifkan. Tunggu integrasi backend.");
+});
+</script>
+</body>
+</html>
